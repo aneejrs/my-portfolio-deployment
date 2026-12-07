@@ -166,9 +166,7 @@ export default function Projects() {
 
         <div className="section-heading">
 
-          <p className="section-label">
-            PROFESSIONAL PROJECTS
-          </p>
+        <p className="section-badge">PROFESSIONAL PROJECTS</p>
 
           <h2>
             Selected work &

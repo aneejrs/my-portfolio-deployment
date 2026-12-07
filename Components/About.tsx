@@ -10,10 +10,7 @@ export default function About() {
       <div className="container">
 
         <div className="section-heading">
-          <p className="section-label">
-            ABOUT ME
-          </p>
-
+            <p className="section-badge">ABOUT ME</p>
           <h2>
             Turning ideas into
             <span> useful products.</span>

@@ -24,6 +24,7 @@ import {
   SiMongodb,
   SiPostman,
   SiVercel,
+  SiExpress,
 } from "react-icons/si";
 
 const skills = [
@@ -60,13 +61,13 @@ const skills = [
   {
     name: "TypeScript",
     category: "Language",
-    level: "Intermediate",
+    level: "Advanced",
     icon: SiTypescript,
   },
   {
     name: "Redux",
     category: "State Management",
-    level: "Intermediate",
+    level: "Advanced",
     icon: SiRedux,
   },
   {
@@ -80,6 +81,12 @@ const skills = [
     category: "Backend",
     level: "Intermediate",
     icon: FaNodeJs,
+  },
+  {
+    name: "Express.js",
+    category: "Backend",
+    level: "Intermediate",
+    icon: SiExpress,
   },
   {
     name: "MongoDB",
@@ -114,7 +121,7 @@ const skills = [
   {
     name: "Sass",
     category: "Styling",
-    level: "Intermediate",
+    level: "Advanced",
     icon: FaSass,
   },
   {
@@ -126,13 +133,13 @@ const skills = [
   {
     name: "Vercel Deployment",
     category: "Deployment",
-    level: "Intermediate",
+    level: "Advanced",
     icon: SiVercel,
   },
   {
     name: "Docker",
     category: "DevOps",
-    level: "Intermediate",
+    level: "Advanced",
     icon: FaDocker,
   },
 ];
@@ -181,7 +188,6 @@ export default function Skills() {
         {/* SKILLS GRID */}
 
         <div className="skills-grid">
-
           {skills.map((skill, index) => {
             const Icon = skill.icon;
 
@@ -189,29 +195,24 @@ export default function Skills() {
               <motion.div
                 key={skill.name}
                 className="skill-card-3d"
-
                 initial={{
                   opacity: 0,
                   y: 35,
                   scale: 0.96,
                 }}
-
                 whileInView={{
                   opacity: 1,
                   y: 0,
                   scale: 1,
                 }}
-
                 viewport={{
                   once: true,
                   amount: 0.15,
                 }}
-
                 transition={{
                   duration: 0.5,
                   delay: index * 0.04,
                 }}
-
                 whileHover={{
                   y: -10,
                   rotateX: 5,
@@ -219,7 +220,6 @@ export default function Skills() {
                   scale: 1.03,
                 }}
               >
-
                 {/* ICON */}
 
                 <div className="skill-icon-large">
@@ -229,22 +229,14 @@ export default function Skills() {
                 {/* NAME + CATEGORY */}
 
                 <div className="skill-content">
-                  <h3>
-                    {skill.name}
-                  </h3>
-
-                  <p>
-                    {skill.category}
-                  </p>
+                  <h3>{skill.name}</h3>
+                  <p>{skill.category}</p>
                 </div>
 
                 {/* LEVEL */}
 
                 <div className="skill-level">
-
-                  <span>
-                    {skill.level}
-                  </span>
+                  <span>{skill.level}</span>
 
                   <div className="skill-level-bar">
                     <div
@@ -255,17 +247,14 @@ export default function Skills() {
                       }
                     />
                   </div>
-
                 </div>
 
               </motion.div>
             );
           })}
-
         </div>
 
       </div>
     </section>
   );
 }
-
