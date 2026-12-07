@@ -107,7 +107,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/Aneej_R_Suku_Resume.pdf"
+              href="/Aneej_R_Suku_Developer_Resume.pdf"
               download
               className="secondary-button"
             >
