@@ -1,19 +1,26 @@
+
 "use client";
 
-import { Canvas, useFrame } from "@react-three/fiber";
+import { useRef } from "react";
+import * as THREE from "three";
+
+import {
+  Canvas,
+  useFrame,
+  type RootState,
+} from "@react-three/fiber";
+
 import {
   Float,
   OrbitControls,
   Sparkles,
 } from "@react-three/drei";
 
-import { useRef } from "react";
-import * as THREE from "three";
-
+// Main rotating 3D core
 function Core() {
   const mesh = useRef<THREE.Mesh>(null);
 
-  useFrame((state) => {
+  useFrame((state: RootState) => {
     if (!mesh.current) return;
 
     mesh.current.rotation.x =
@@ -39,6 +46,7 @@ function Core() {
   );
 }
 
+// Inner glowing sphere
 function InnerCore() {
   return (
     <mesh>
@@ -55,6 +63,7 @@ function InnerCore() {
   );
 }
 
+// Rotating orbital rings
 function Ring({
   rotation,
 }: {
@@ -62,7 +71,7 @@ function Ring({
 }) {
   const ring = useRef<THREE.Mesh>(null);
 
-  useFrame((state) => {
+  useFrame((state: RootState) => {
     if (!ring.current) return;
 
     ring.current.rotation.z =
@@ -85,6 +94,7 @@ function Ring({
   );
 }
 
+// Complete 3D scene
 function SceneObjects() {
   return (
     <>
@@ -126,6 +136,7 @@ function SceneObjects() {
   );
 }
 
+// Main exported component
 export default function Scene3D() {
   return (
     <div className="scene-container">
@@ -135,6 +146,10 @@ export default function Scene3D() {
           fov: 42,
         }}
         dpr={[1, 1.5]}
+        gl={{
+          antialias: true,
+          alpha: true,
+        }}
       >
         <SceneObjects />
 
