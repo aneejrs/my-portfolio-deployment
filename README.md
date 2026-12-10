@@ -4,7 +4,7 @@ A modern, responsive, and professional developer portfolio built with **Next.js,
 
 ## 🌐 Live Demo
 
-**Portfolio:** https://my-portfolio-deployment-8zmo.vercel.app/
+**Portfolio:** [https://my-portfolio-deployment-8zmo.vercel.app/](https://aneejsuku-portfolio.vercel.app/)
 
 ## 👨‍💻 About Me
 
