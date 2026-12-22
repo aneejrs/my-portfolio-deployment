@@ -52,7 +52,7 @@ export default function Hero() {
   </h1>
 
   <h2 className="hero-position">
-    Fullstack Developer
+    Frontend Developer
   </h2>
 </div>
 
@@ -85,7 +85,7 @@ export default function Hero() {
               </div>
             </div>
 
-            <div className="summary-line"></div>
+            {/* <div className="summary-line"></div>
 
             <div className="summary-item">
               <strong>4+</strong>
@@ -93,7 +93,7 @@ export default function Hero() {
                 <span>Years</span>
                 <small>Operations</small>
               </div>
-            </div>
+            </div> */}
 
           </div>
 

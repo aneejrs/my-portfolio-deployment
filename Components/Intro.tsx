@@ -128,7 +128,7 @@ export default function Intro({ onComplete }: IntroProps) {
           zIndex: 1,
         }}
       >
-        FULLSTACK DEVELOPER
+        FRONTEND DEVELOPER
       </motion.p>
 
       {/* Tagline */}

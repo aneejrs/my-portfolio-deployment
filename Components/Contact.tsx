@@ -40,10 +40,7 @@ export default function Contact() {
         <div className="contact-premium">
 
           <p className="contact-description">
-            I'm currently open to Software Developer opportunities
-            and exciting collaborations. If you're looking for
-            someone passionate about building modern web experiences,
-            let's connect.
+            I'm currently open to Frontend Developer and Software Developer opportunities. Let's connect and build something meaningful together.
           </p>
 
           {/* EMAIL BUTTON */}

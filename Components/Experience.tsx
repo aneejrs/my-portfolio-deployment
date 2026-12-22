@@ -9,7 +9,7 @@ const experiences = [
     location: "Trivandrum, Kerala, India",
     period: "Sep 2025 – Present",
     description:
-      "Developed modern and responsive web applications using React.js and Next.js. Built reusable UI components, integrated APIs and worked with modern frontend development practices.",
+      "Developed responsive web applications using React.js, Next.js, TypeScript, and JavaScript. Built reusable UI components, integrated REST APIs, implemented CRUD operations and JWT-based authentication, and contributed to debugging, testing, and deployment.",
   },
   {
     role: "Relationship Manager",
@@ -17,7 +17,7 @@ const experiences = [
     location: "Kochi, Kerala, India",
     period: "Dec 2024 – Sep 2025",
     description:
-      "Managing client relationships, business operations, customer requirements and insurance-related processes while ensuring service quality and business growth.",
+      "Managed client relationships, understood customer requirements, coordinated business operations, and supported insurance-related processes while maintaining service quality and client satisfaction.",
   },
    {
     role: "Process Associate",
@@ -25,15 +25,15 @@ const experiences = [
     location: "Trivandrum, Kerala, India",
     period: "Jun 2022 – Oct 2022",
     description:
-      "Processed medical billing, claims management and Revenue Cycle Management (RCM) activities to ensure timely reimbursement. Verified patient demographics, insurance coverage, eligibility and authorization details prior to claim submission. Performed payment posting, account reconciliation and claims follow-up while maintaining accuracy and compliance standards.",
+      "Handled medical billing, insurance claims processing, eligibility verification, payment posting, account reconciliation, and claims follow-up while maintaining accuracy and compliance with US healthcare processes.",
   },
   {
-    role: "Data Processing Executive",
+    role: "Data Processing Team Lead",
     company: "Standout IT Solutions",
     location: "Technopark, Trivandrum, Kerala, India",
     period: "Jan 2018 – Apr 2022",
     description:
-      "Handled data processing, verification and business operations while maintaining accuracy, productivity and quality standards.",
+      "Managed US-based data processing operations, maintained process accuracy, monitored SLA and TAT requirements, prepared operational reports, and supported team coordination and quality standards.",
   },
  
 ];
