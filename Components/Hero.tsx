@@ -52,7 +52,7 @@ export default function Hero() {
   </h1>
 
   <h2 className="hero-position">
-    Frontend Developer
+    Fullstack Developer
   </h2>
 </div>
 

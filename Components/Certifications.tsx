@@ -35,16 +35,24 @@ const certifications = [
   },
 
   {
-    title: "Developer Essentials",
+    title: "Developer Essentials - MERNstack",
     issuer: "Kerala Blockchain Academy",
     category: "Technology",
-    icon: <FaCertificate />,
+    icon: <FaCode />,
     description:
-      "Certification covering essential concepts and fundamentals related to modern software and blockchain technologies.",
+      "Certification covering MERN Stack development fundamentals, including MongoDB, Express.js, React.js, and Node.js, along with modern software development concepts and blockchain technologies..",
     link: "#",
   },
 
- 
+  // {
+  // title: "Python Development",
+  // issuer: "Udemy",
+  // category: "Programming",
+  // icon: <FaCode />,
+  // description:
+  //   "Certification in Python Development covering Python programming fundamentals, core concepts, and practical development skills.",
+  // link: "#",
+  // },
   
 ];
 
